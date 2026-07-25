@@ -1,2 +1,6 @@
 node_modules/
+Frontend/node_modules/
+Frontend/dist/
 .env
+.DS_Store
+npm-debug.log*

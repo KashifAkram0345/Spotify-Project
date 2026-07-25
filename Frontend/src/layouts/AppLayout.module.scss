@@ -1,0 +1,10 @@
+.shell { min-height: 100vh; display: grid; grid-template-columns: 284px 1fr; padding-bottom: 106px; }
+.sidebar { position: sticky; top: 0; height: 100vh; padding: 24px 18px; background: linear-gradient(180deg, rgba(10, 13, 18, .86), rgba(3, 4, 6, .72)); border-right: 1px solid rgba(255,255,255,.1); backdrop-filter: blur(24px); }
+.logo { display: grid; gap: 2px; font-weight: 950; font-size: 1.45rem; margin-bottom: 30px; letter-spacing: .01em; span { color: var(--gold); font-size: .76rem; text-transform: uppercase; } }
+nav, .dashboards { display: grid; gap: 8px; }
+nav a, .dashboards a, .topbar a, .topbar button { display: flex; align-items: center; gap: 12px; padding: 13px 14px; border-radius: 10px; color: #c4cad5; background: transparent; transition: transform .2s ease, background .2s ease, color .2s ease; }
+nav a:hover, nav a[class*="active"], .dashboards a:hover, .dashboards a[class*="active"] { color: white; background: linear-gradient(135deg, rgba(30,215,96,.16), rgba(100,216,255,.09)); transform: translateX(3px); }
+.dashboards { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); }
+.main { padding: 20px clamp(16px, 4vw, 42px) 40px; min-width: 0; }
+.topbar { position: sticky; top: 0; z-index: 10; height: 64px; display: flex; align-items: center; justify-content: flex-end; gap: 12px; color: #d6dae2; backdrop-filter: blur(16px); span { padding: 10px 14px; border: 1px solid rgba(255,255,255,.1); border-radius: 999px; background: rgba(255,255,255,.055); } button, a { background: linear-gradient(135deg, #f8fafc, #d5b05c); color: #050505; border-radius: 999px; padding: 10px 16px; font-weight: 900; } }
+@media (max-width: 820px) { .shell { grid-template-columns: 1fr; } .sidebar { position: static; height: auto; } nav, .dashboards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
