@@ -1,0 +1,7 @@
+.row { width: 100%; min-height: 70px; display: grid; grid-template-columns: 34px 54px minmax(140px, 1fr) minmax(120px, .8fr) 80px 60px 28px 28px; align-items: center; gap: 14px; padding: 10px 14px; border-radius: 8px; background: transparent; color: #d8d8d8; text-align: left; }
+.row:hover { background: rgba(255,255,255,.08); color: white; }
+.row img { width: 54px; height: 54px; object-fit: cover; border-radius: 6px; }
+.meta { display: grid; gap: 4px; min-width: 0; strong, small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } small { color: #a8a8a8; } }
+.index { color: #888; }
+.heart { color: #1ed760; }
+@media (max-width: 760px) { .row { grid-template-columns: 24px 48px 1fr 42px; } .row span:nth-of-type(3), .row span:nth-of-type(4), .row span:nth-of-type(5), .heart { display: none; } }
